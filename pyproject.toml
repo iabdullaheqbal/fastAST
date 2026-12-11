@@ -76,3 +76,9 @@ include = [
     "python/fastast/_core.pyi",
     "python/fastast/ui_dist/**/*"
 ]
+
+[dependency-groups]
+dev = [
+    "maturin>=1.16.0",
+    "pytest>=9.1.1",
+]
